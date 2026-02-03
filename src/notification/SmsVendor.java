@@ -1,4 +1,4 @@
-package machineCode.Flipkart.peer_to_peer_delivery.notification;
+package notification;
 
 public class SmsVendor implements NotificationVendor {
 

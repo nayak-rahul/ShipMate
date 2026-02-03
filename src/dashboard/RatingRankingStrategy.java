@@ -1,7 +1,7 @@
-package machineCode.Flipkart.peer_to_peer_delivery.dashboard;
+package dashboard;
 
-import machineCode.Flipkart.peer_to_peer_delivery.model.Driver;
-import machineCode.Flipkart.peer_to_peer_delivery.rating.RatingService;
+import model.Driver;
+import rating.RatingService;
 
 import java.util.Comparator;
 import java.util.List;

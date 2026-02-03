@@ -1,4 +1,4 @@
-package machineCode.Flipkart.peer_to_peer_delivery.constants;
+package constants;
 
 public enum DriverStatus {
     IDLE,

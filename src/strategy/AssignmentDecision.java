@@ -1,8 +1,8 @@
-package machineCode.Flipkart.peer_to_peer_delivery.strategy;
+package strategy;
 
 
-import machineCode.Flipkart.peer_to_peer_delivery.model.Driver;
-import machineCode.Flipkart.peer_to_peer_delivery.model.Order;
+import model.Driver;
+import model.Order;
 
 public class AssignmentDecision {
 

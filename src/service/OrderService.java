@@ -1,7 +1,7 @@
-package machineCode.Flipkart.peer_to_peer_delivery.service;
+package service;
 
 
-import machineCode.Flipkart.peer_to_peer_delivery.view.OrderView;
+import view.OrderView;
 
 import java.util.List;
 import java.util.Map;

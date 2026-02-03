@@ -1,12 +1,12 @@
-package machineCode.Flipkart.peer_to_peer_delivery.service.impl;
+package service.impl;
 
-import machineCode.Flipkart.peer_to_peer_delivery.constants.OrderStatus;
-import machineCode.Flipkart.peer_to_peer_delivery.model.Driver;
-import machineCode.Flipkart.peer_to_peer_delivery.model.Order;
-import machineCode.Flipkart.peer_to_peer_delivery.repository.Registry;
-import machineCode.Flipkart.peer_to_peer_delivery.service.StatusService;
+import constants.OrderStatus;
+import model.Driver;
+import model.Order;
+import repository.Registry;
+import service.StatusService;
 
-import static machineCode.Flipkart.peer_to_peer_delivery.constants.OrderStatus.DELIVERED;
+import static constants.OrderStatus.DELIVERED;
 
 public class StatusServiceImpl implements StatusService {
 

@@ -1,9 +1,9 @@
-package machineCode.Flipkart.peer_to_peer_delivery.service.impl;
+package service.impl;
 
 
-import machineCode.Flipkart.peer_to_peer_delivery.model.Customer;
-import machineCode.Flipkart.peer_to_peer_delivery.repository.Registry;
-import machineCode.Flipkart.peer_to_peer_delivery.service.CustomerService;
+import model.Customer;
+import repository.Registry;
+import service.CustomerService;
 
 public class CustomerServiceImpl implements CustomerService {
 

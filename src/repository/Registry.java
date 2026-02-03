@@ -1,10 +1,10 @@
-package machineCode.Flipkart.peer_to_peer_delivery.repository;
+package repository;
 
 
 
-import machineCode.Flipkart.peer_to_peer_delivery.model.Customer;
-import machineCode.Flipkart.peer_to_peer_delivery.model.Driver;
-import machineCode.Flipkart.peer_to_peer_delivery.model.Order;
+import model.Customer;
+import model.Driver;
+import model.Order;
 
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;

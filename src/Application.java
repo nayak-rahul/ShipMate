@@ -1,17 +1,14 @@
-package machineCode.Flipkart.peer_to_peer_delivery;
-
-
-import machineCode.Flipkart.peer_to_peer_delivery.dashboard.DashboardService;
-import machineCode.Flipkart.peer_to_peer_delivery.dashboard.OrdersCountRankingStrategy;
-import machineCode.Flipkart.peer_to_peer_delivery.dashboard.RatingRankingStrategy;
-import machineCode.Flipkart.peer_to_peer_delivery.notification.EmailVendor;
-import machineCode.Flipkart.peer_to_peer_delivery.notification.NotificationService;
-import machineCode.Flipkart.peer_to_peer_delivery.notification.SmsVendor;
-import machineCode.Flipkart.peer_to_peer_delivery.rating.RatingService;
-import machineCode.Flipkart.peer_to_peer_delivery.repository.Registry;
-import machineCode.Flipkart.peer_to_peer_delivery.service.*;
-import machineCode.Flipkart.peer_to_peer_delivery.service.impl.*;
-import machineCode.Flipkart.peer_to_peer_delivery.strategy.FifoAssignmentStrategy;
+import dashboard.DashboardService;
+import dashboard.OrdersCountRankingStrategy;
+import dashboard.RatingRankingStrategy;
+import notification.EmailVendor;
+import notification.NotificationService;
+import notification.SmsVendor;
+import rating.RatingService;
+import repository.Registry;
+import service.*;
+import service.impl.*;
+import strategy.FifoAssignmentStrategy;
 
 import java.util.List;
 import java.util.Scanner;

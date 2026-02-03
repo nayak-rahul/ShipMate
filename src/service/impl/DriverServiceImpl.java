@@ -1,11 +1,11 @@
-package machineCode.Flipkart.peer_to_peer_delivery.service.impl;
+package service.impl;
 
 
-import machineCode.Flipkart.peer_to_peer_delivery.model.Driver;
-import machineCode.Flipkart.peer_to_peer_delivery.repository.Registry;
-import machineCode.Flipkart.peer_to_peer_delivery.service.AssignmentService;
-import machineCode.Flipkart.peer_to_peer_delivery.service.DriverService;
-import machineCode.Flipkart.peer_to_peer_delivery.view.DriverView;
+import model.Driver;
+import repository.Registry;
+import service.AssignmentService;
+import service.DriverService;
+import view.DriverView;
 
 import java.util.List;
 import java.util.stream.Collectors;

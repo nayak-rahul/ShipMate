@@ -1,6 +1,6 @@
-package machineCode.Flipkart.peer_to_peer_delivery.model;
+package model;
 
-import machineCode.Flipkart.peer_to_peer_delivery.constants.DriverStatus;
+import constants.DriverStatus;
 
 import java.util.concurrent.locks.ReentrantLock;
 

@@ -1,6 +1,6 @@
-package machineCode.Flipkart.peer_to_peer_delivery.model;
+package model;
 
-import machineCode.Flipkart.peer_to_peer_delivery.constants.OrderStatus;
+import constants.OrderStatus;
 
 import java.time.Instant;
 import java.util.concurrent.locks.ReentrantLock;

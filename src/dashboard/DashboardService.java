@@ -1,9 +1,9 @@
-package machineCode.Flipkart.peer_to_peer_delivery.dashboard;
+package dashboard;
 
 
 
-import machineCode.Flipkart.peer_to_peer_delivery.model.Driver;
-import machineCode.Flipkart.peer_to_peer_delivery.repository.Registry;
+import model.Driver;
+import repository.Registry;
 
 import java.util.List;
 

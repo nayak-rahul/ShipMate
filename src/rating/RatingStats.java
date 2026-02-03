@@ -1,4 +1,4 @@
-package machineCode.Flipkart.peer_to_peer_delivery.rating;
+package rating;
 
 
 public class RatingStats {

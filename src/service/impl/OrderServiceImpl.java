@@ -1,16 +1,16 @@
-package machineCode.Flipkart.peer_to_peer_delivery.service.impl;
+package service.impl;
 
-import machineCode.Flipkart.peer_to_peer_delivery.constants.DriverStatus;
-import machineCode.Flipkart.peer_to_peer_delivery.constants.OrderStatus;
-import machineCode.Flipkart.peer_to_peer_delivery.model.Driver;
-import machineCode.Flipkart.peer_to_peer_delivery.model.ItemCatalog;
-import machineCode.Flipkart.peer_to_peer_delivery.model.Order;
-import machineCode.Flipkart.peer_to_peer_delivery.notification.NotificationService;
-import machineCode.Flipkart.peer_to_peer_delivery.repository.Registry;
-import machineCode.Flipkart.peer_to_peer_delivery.service.AssignmentService;
-import machineCode.Flipkart.peer_to_peer_delivery.service.OrderService;
-import machineCode.Flipkart.peer_to_peer_delivery.service.OrderTimeoutService;
-import machineCode.Flipkart.peer_to_peer_delivery.view.OrderView;
+import constants.DriverStatus;
+import constants.OrderStatus;
+import model.Driver;
+import model.ItemCatalog;
+import model.Order;
+import notification.NotificationService;
+import repository.Registry;
+import service.AssignmentService;
+import service.OrderService;
+import service.OrderTimeoutService;
+import view.OrderView;
 
 import java.util.List;
 import java.util.Map;
@@ -18,7 +18,7 @@ import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.stream.Collectors;
 
-import static machineCode.Flipkart.peer_to_peer_delivery.constants.OrderStatus.DELIVERED;
+import static constants.OrderStatus.DELIVERED;
 
 public class OrderServiceImpl implements OrderService {
 

@@ -1,15 +1,15 @@
-package machineCode.Flipkart.peer_to_peer_delivery.service.impl;
+package service.impl;
 
 
-import machineCode.Flipkart.peer_to_peer_delivery.constants.DriverStatus;
-import machineCode.Flipkart.peer_to_peer_delivery.constants.OrderStatus;
-import machineCode.Flipkart.peer_to_peer_delivery.model.Driver;
-import machineCode.Flipkart.peer_to_peer_delivery.model.Order;
-import machineCode.Flipkart.peer_to_peer_delivery.notification.NotificationService;
-import machineCode.Flipkart.peer_to_peer_delivery.repository.Registry;
-import machineCode.Flipkart.peer_to_peer_delivery.service.AssignmentService;
-import machineCode.Flipkart.peer_to_peer_delivery.strategy.AssignmentDecision;
-import machineCode.Flipkart.peer_to_peer_delivery.strategy.AssignmentStrategy;
+import constants.DriverStatus;
+import constants.OrderStatus;
+import model.Driver;
+import model.Order;
+import notification.NotificationService;
+import repository.Registry;
+import service.AssignmentService;
+import strategy.AssignmentDecision;
+import strategy.AssignmentStrategy;
 
 import java.util.Queue;
 import java.util.concurrent.ConcurrentLinkedQueue;

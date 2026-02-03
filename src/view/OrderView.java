@@ -1,4 +1,4 @@
-package machineCode.Flipkart.peer_to_peer_delivery.view;
+package view;
 
 
 public class OrderView {

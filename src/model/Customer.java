@@ -1,4 +1,4 @@
-package machineCode.Flipkart.peer_to_peer_delivery.model;
+package model;
 
 public class Customer {
     final String id;
